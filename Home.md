@@ -22,7 +22,7 @@ Yes, if your last login longer than 1 years ago, then your account will be delet
 
 
  ### Where can I set the details of my server?
-Our script comes with a config file. Most details can be edited in the config file.<br>
+Our script comes with a `.env` file. Most details can be edited in the `.env` file.<br>
 To edit the banner, description, Discord-invite-link, website-url you must be logged in and you can change this in your profile.
 
 
