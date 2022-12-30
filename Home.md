@@ -2,7 +2,7 @@
 ### How do I register my server?
 1. you need Discord for verification<br>
 2. click on login<br>
-3. install our script (<a href="https://github.com/k37z3r/toplist" target="_blank">https://github.com/k37z3r/toplist</a>) on your server (alt:V)<br>
+3. install our script (<a href="https://github.com/k37z3r/toplist" target="_blank">https://github.com/k37z3r/toplist</a>) on your server<br>
 4. restart your server<br>
 5. advertise to your users for likes
 
